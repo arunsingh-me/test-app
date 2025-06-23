@@ -1,0 +1,12 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3000:80"
+    environment:
+      - NODE_ENV=production
+    restart: unless-stopped
+    # Uncomment if you want to mount local files for live reload (dev only)
+    # volumes:
+    #   - ./public:/usr/share/nginx/html/public
+    #   - ./dist:/usr/share/nginx/html
